@@ -1,3 +1,5 @@
+> For AI agents: the complete documentation index is available at /docs/llms.txt, the full documentation bundle is available at /docs/llms-full.txt.
+
 # Payment Types
 
 Payment types define the methods by which customers can pay invoices.
@@ -9,23 +11,23 @@ Payment types define the methods by which customers can pay invoices.
 
 ## Creating a Payment Type
 
-| Field | Description |
-|-------|-------------|
+| Field         | Description                                                 |
+| ------------- | ----------------------------------------------------------- |
 | **Type Name** | Display name (e.g., "Credit Card", "Bank Transfer", "Cash") |
-| **Enabled** | Enable or disable this payment type |
-| **Default** | Set as the default for new invoices |
+| **Enabled**   | Enable or disable this payment type                         |
+| **Default**   | Set as the default for new invoices                         |
 
 ## Built-in Payment Types
 
-| Type | Use Case |
-|------|----------|
-| **Cash** | Physical currency payments |
-| **Check** | Paper check deposits |
-| **Credit Card** | Card payments processed manually or via gateway |
+| Type               | Use Case                                        |
+| ------------------ | ----------------------------------------------- |
+| **Cash**           | Physical currency payments                      |
+| **Check**          | Paper check deposits                            |
+| **Credit Card**    | Card payments processed manually or via gateway |
 | **Online Payment** | Payment processed through an integrated gateway |
-| **Bank Transfer** | Direct deposit or wire transfer |
-| **Money Order** | Postal money orders |
-| **Other** | Any custom payment method |
+| **Bank Transfer**  | Direct deposit or wire transfer                 |
+| **Money Order**    | Postal money orders                             |
+| **Other**          | Any custom payment method                       |
 
 ## Online Payment Types
 

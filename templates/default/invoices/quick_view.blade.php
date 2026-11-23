@@ -4,55 +4,55 @@
 
     <div class="card-body">
 
-    {{-- Action buttons: segmented control --}}
-    <div class="mb-4 d-flex justify-content-center">
-        <div class="segmented-control segmented-control-btn">
-            <label class="segmented-control-item" title="{{ $LANG['print_preview_tooltip'] ?? '' }}" onclick="siPreviewModal('index.php?module=export&amp;view=invoice&amp;id={{ urlencode($invoice['id'] ?? '') }}&amp;format=print','{{ addslashes($LANG['print_preview'] ?? '') }}','index.php?module=export&amp;view=invoice&amp;id={{ urlencode($invoice['id'] ?? '') }}&amp;format=pdf')">
-                <input type="radio" class="segmented-control-input">
-                <span class="segmented-control-label"><i class="ti ti-printer me-md-1"></i><span class="d-none d-md-inline">{{ $LANG['print_preview'] ?? '' }}</span></span>
-            </label>
-            <label class="segmented-control-item" title="{{ $LANG['edit'] ?? '' }}" onclick="window.location='index.php?module=invoices&amp;view=details&amp;id={{ urlencode($invoice['id'] ?? '') }}&amp;action=view'">
-                <input type="radio" class="segmented-control-input">
-                <span class="segmented-control-label"><i class="ti ti-edit me-md-1"></i><span class="d-none d-md-inline">{{ $LANG['edit'] ?? '' }}</span></span>
-            </label>
-            <label class="segmented-control-item" title="{{ $LANG['duplicate'] ?? 'Duplicate' }}" onclick="window.location='index.php?module=invoices&amp;view=duplicate&amp;id={{ urlencode($invoice['id'] ?? '') }}'">
-                <input type="radio" class="segmented-control-input">
-                <span class="segmented-control-label"><i class="ti ti-copy me-md-1"></i><span class="d-none d-md-inline">{{ $LANG['duplicate'] ?? 'Duplicate' }}</span></span>
-            </label>
-            <label class="segmented-control-item" title="{{ $LANG['process_payment'] ?? '' }}" onclick="window.location='index.php?module=payments&amp;view=process&amp;id={{ urlencode($invoice['id'] ?? '') }}&amp;op=pay_selected_invoice'">
-                <input type="radio" class="segmented-control-input">
-                <span class="segmented-control-label"><i class="ti ti-cash me-md-1"></i><span class="d-none d-md-inline">{{ $LANG['process_payment'] ?? '' }}</span></span>
-            </label>
-            @if(($eway_pre_check ?? '') == 'true')
-            <label class="segmented-control-item" title="{{ $LANG['process_payment_via_eway'] ?? '' }}" onclick="window.location='index.php?module=payments&amp;view=eway&amp;id={{ urlencode($invoice['id'] ?? '') }}'">
-                <input type="radio" class="segmented-control-input">
-                <span class="segmented-control-label"><i class="ti ti-cash me-md-1"></i><span class="d-none d-md-inline">{{ $LANG['process_payment_via_eway'] ?? '' }}</span></span>
-            </label>
-            @endif
-            <label class="segmented-control-item" title="{{ $LANG['export_pdf'] ?? '' }}" onclick="window.open('index.php?module=export&amp;view=invoice&amp;id={{ urlencode($invoice['id'] ?? '') }}&amp;format=pdf','_blank')">
-                <input type="radio" class="segmented-control-input">
-                <span class="segmented-control-label"><i class="ti ti-file-type-pdf me-md-1"></i><span class="d-none d-md-inline">{{ $LANG['pdf'] ?? '' }}</span></span>
-            </label>
-            <label class="segmented-control-item" title="{{ $LANG['export_as'] ?? '' }} .{{ $spreadsheet ?? 'xls' }}" onclick="window.location='index.php?module=export&amp;view=invoice&amp;id={{ urlencode($invoice['id'] ?? '') }}&amp;format=file&amp;filetype={{ urlencode($spreadsheet ?? 'xls') }}'">
-                <input type="radio" class="segmented-control-input">
-                <span class="segmented-control-label"><i class="ti ti-file-spreadsheet me-md-1"></i><span class="d-none d-md-inline">.{{ strtoupper($spreadsheet ?? 'xls') }}</span></span>
-            </label>
-            <label class="segmented-control-item" title="{{ $LANG['export_as'] ?? '' }} .{{ $wordprocessor ?? 'doc' }}" onclick="window.location='index.php?module=export&amp;view=invoice&amp;id={{ urlencode($invoice['id'] ?? '') }}&amp;format=file&amp;filetype={{ urlencode($wordprocessor ?? 'doc') }}'">
-                <input type="radio" class="segmented-control-input">
-                <span class="segmented-control-label"><i class="ti ti-file-text me-md-1"></i><span class="d-none d-md-inline">.{{ strtoupper($wordprocessor ?? 'doc') }}</span></span>
-            </label>
-            <label class="segmented-control-item" title="{{ $LANG['email'] ?? '' }}" onclick="window.location='index.php?module=invoices&amp;view=email&amp;stage=1&amp;id={{ urlencode($invoice['id'] ?? '') }}'">
-                <input type="radio" class="segmented-control-input">
-                <span class="segmented-control-label"><i class="ti ti-mail me-md-1"></i><span class="d-none d-md-inline">{{ $LANG['email'] ?? '' }}</span></span>
-            </label>
-            @if(isset($defaults->delete) && $defaults->delete == '1')
-            <label class="segmented-control-item text-danger" title="{{ $LANG['delete'] ?? '' }}" onclick="window.location='index.php?module=invoices&amp;view=delete&amp;stage=1&amp;id={{ urlencode($invoice['id'] ?? '') }}'">
-                <input type="radio" class="segmented-control-input">
-                <span class="segmented-control-label"><i class="ti ti-trash me-md-1"></i><span class="d-none d-md-inline">{{ $LANG['delete'] ?? '' }}</span></span>
-            </label>
-            @endif
+        {{-- Action buttons: segmented control --}}
+        <div class="mb-4 d-flex justify-content-center">
+            <div class="segmented-control segmented-control-btn">
+                <label class="segmented-control-item" title="{{ $LANG['print_preview_tooltip'] ?? '' }}" onclick="siPreviewModal('index.php?module=export&amp;view=invoice&amp;id={{ urlencode($invoice['id'] ?? '') }}&amp;format=print','{{ addslashes($LANG['print_preview'] ?? '') }}','index.php?module=export&amp;view=invoice&amp;id={{ urlencode($invoice['id'] ?? '') }}&amp;format=pdf')">
+                    <input type="radio" class="segmented-control-input">
+                    <span class="segmented-control-label"><i class="ti ti-printer me-md-1"></i><span class="d-none d-md-inline">{{ $LANG['print_preview'] ?? '' }}</span></span>
+                </label>
+                <label class="segmented-control-item" title="{{ $LANG['edit'] ?? '' }}" onclick="window.location='index.php?module=invoices&amp;view=details&amp;id={{ urlencode($invoice['id'] ?? '') }}&amp;action=view'">
+                    <input type="radio" class="segmented-control-input">
+                    <span class="segmented-control-label"><i class="ti ti-edit me-md-1"></i><span class="d-none d-md-inline">{{ $LANG['edit'] ?? '' }}</span></span>
+                </label>
+                <label class="segmented-control-item" title="{{ $LANG['duplicate'] ?? 'Duplicate' }}" onclick="window.location='index.php?module=invoices&amp;view=duplicate&amp;id={{ urlencode($invoice['id'] ?? '') }}'">
+                    <input type="radio" class="segmented-control-input">
+                    <span class="segmented-control-label"><i class="ti ti-copy me-md-1"></i><span class="d-none d-md-inline">{{ $LANG['duplicate'] ?? 'Duplicate' }}</span></span>
+                </label>
+                <label class="segmented-control-item" title="{{ $LANG['process_payment'] ?? '' }}" onclick="window.location='index.php?module=payments&amp;view=process&amp;id={{ urlencode($invoice['id'] ?? '') }}&amp;op=pay_selected_invoice'">
+                    <input type="radio" class="segmented-control-input">
+                    <span class="segmented-control-label"><i class="ti ti-cash me-md-1"></i><span class="d-none d-md-inline">{{ $LANG['process_payment'] ?? '' }}</span></span>
+                </label>
+                @if(($eway_pre_check ?? '') == 'true')
+                <label class="segmented-control-item" title="{{ $LANG['process_payment_via_eway'] ?? '' }}" onclick="window.location='index.php?module=payments&amp;view=eway&amp;id={{ urlencode($invoice['id'] ?? '') }}'">
+                    <input type="radio" class="segmented-control-input">
+                    <span class="segmented-control-label"><i class="ti ti-cash me-md-1"></i><span class="d-none d-md-inline">{{ $LANG['process_payment_via_eway'] ?? '' }}</span></span>
+                </label>
+                @endif
+                <label class="segmented-control-item" title="{{ $LANG['export_pdf'] ?? '' }}" onclick="window.open('index.php?module=export&amp;view=invoice&amp;id={{ urlencode($invoice['id'] ?? '') }}&amp;format=pdf','_blank')">
+                    <input type="radio" class="segmented-control-input">
+                    <span class="segmented-control-label"><i class="ti ti-file-type-pdf me-md-1"></i><span class="d-none d-md-inline">{{ $LANG['pdf'] ?? '' }}</span></span>
+                </label>
+                <label class="segmented-control-item" title="{{ $LANG['export_as'] ?? '' }} .{{ $spreadsheet ?? 'xls' }}" onclick="window.location='index.php?module=export&amp;view=invoice&amp;id={{ urlencode($invoice['id'] ?? '') }}&amp;format=file&amp;filetype={{ urlencode($spreadsheet ?? 'xls') }}'">
+                    <input type="radio" class="segmented-control-input">
+                    <span class="segmented-control-label"><i class="ti ti-file-spreadsheet me-md-1"></i><span class="d-none d-md-inline">.{{ strtoupper($spreadsheet ?? 'xls') }}</span></span>
+                </label>
+                <label class="segmented-control-item" title="{{ $LANG['export_as'] ?? '' }} .{{ $wordprocessor ?? 'doc' }}" onclick="window.location='index.php?module=export&amp;view=invoice&amp;id={{ urlencode($invoice['id'] ?? '') }}&amp;format=file&amp;filetype={{ urlencode($wordprocessor ?? 'doc') }}'">
+                    <input type="radio" class="segmented-control-input">
+                    <span class="segmented-control-label"><i class="ti ti-file-text me-md-1"></i><span class="d-none d-md-inline">.{{ strtoupper($wordprocessor ?? 'doc') }}</span></span>
+                </label>
+                <label class="segmented-control-item" title="{{ $LANG['email'] ?? '' }}" onclick="window.location='index.php?module=invoices&amp;view=email&amp;stage=1&amp;id={{ urlencode($invoice['id'] ?? '') }}'">
+                    <input type="radio" class="segmented-control-input">
+                    <span class="segmented-control-label"><i class="ti ti-mail me-md-1"></i><span class="d-none d-md-inline">{{ $LANG['email'] ?? '' }}</span></span>
+                </label>
+                @if(isset($defaults->delete) && $defaults->delete == '1')
+                <label class="segmented-control-item text-danger" title="{{ $LANG['delete'] ?? '' }}" onclick="window.location='index.php?module=invoices&amp;view=delete&amp;stage=1&amp;id={{ urlencode($invoice['id'] ?? '') }}'">
+                    <input type="radio" class="segmented-control-input">
+                    <span class="segmented-control-label"><i class="ti ti-trash me-md-1"></i><span class="d-none d-md-inline">{{ $LANG['delete'] ?? '' }}</span></span>
+                </label>
+                @endif
+            </div>
         </div>
-    </div>
 
         {{-- Invoice number + date --}}
         <div class="mb-4 pb-3 border-bottom">
@@ -103,7 +103,7 @@
                     @if(!empty($biller['street_address'])){{ $biller['street_address'] }}<br />@endif
                     @if(!empty($biller['street_address2'])){{ $biller['street_address2'] }}<br />@endif
                     @php
-                        $billerCity = trim(($biller['city'] ?? '') . (!empty($biller['city']) && (!empty($biller['state']) || !empty($biller['zip_code'])) ? ', ' : '') . ($biller['state'] ?? '') . (!empty($biller['state']) && !empty($biller['zip_code']) ? ' ' : '') . ($biller['zip_code'] ?? ''));
+                    $billerCity = trim(($biller['city'] ?? '') . (!empty($biller['city']) && (!empty($biller['state']) || !empty($biller['zip_code'])) ? ', ' : '') . ($biller['state'] ?? '') . (!empty($biller['state']) && !empty($biller['zip_code']) ? ' ' : '') . ($biller['zip_code'] ?? ''));
                     @endphp
                     @if(!empty($billerCity)){{ $billerCity }}<br />@endif
                     @if(!empty($biller['country'])){{ $biller['country'] }}<br />@endif
@@ -131,7 +131,7 @@
                     @if(!empty($customer['street_address'])){{ $customer['street_address'] }}<br />@endif
                     @if(!empty($customer['street_address2'])){{ $customer['street_address2'] }}<br />@endif
                     @php
-                        $customerCity = trim(($customer['city'] ?? '') . (!empty($customer['city']) && (!empty($customer['state']) || !empty($customer['zip_code'])) ? ', ' : '') . ($customer['state'] ?? '') . (!empty($customer['state']) && !empty($customer['zip_code']) ? ' ' : '') . ($customer['zip_code'] ?? ''));
+                    $customerCity = trim(($customer['city'] ?? '') . (!empty($customer['city']) && (!empty($customer['state']) || !empty($customer['zip_code'])) ? ', ' : '') . ($customer['state'] ?? '') . (!empty($customer['state']) && !empty($customer['zip_code']) ? ' ' : '') . ($customer['zip_code'] ?? ''));
                     @endphp
                     @if(!empty($customerCity)){{ $customerCity }}<br />@endif
                     @if(!empty($customer['country'])){{ $customer['country'] }}<br />@endif
@@ -139,7 +139,7 @@
                     @if(!empty($customer['mobile_phone'])){{ $LANG['mobile_short'] ?? '' }}: {{ $customer['mobile_phone'] }}<br />@endif
                     @if(!empty($customer['fax'])){{ $LANG['fax'] ?? '' }}: {{ $customer['fax'] }}<br />@endif
                     @if(!empty($customer['email']))<a href="mailto:{{ $customer['email'] }}">{{ $customer['email'] }}</a><br />@endif
-                    @if(!empty($customer['custom_field1']) && !empty($customFieldLabels['customer_cf1'])){{ $customFieldLabels['customer_cf1'] }}: {{ $customer['custom_field1'] }}<br />@endif
+                    <!-- @if(!empty($customer['custom_field1']) && !empty($customFieldLabels['customer_cf1'])){{ $customFieldLabels['customer_cf1'] }}: {{ $customer['custom_field1'] }}<br />@endif -->
                     @if(!empty($customer['custom_field2']) && !empty($customFieldLabels['customer_cf2'])){{ $customFieldLabels['customer_cf2'] }}: {{ $customer['custom_field2'] }}<br />@endif
                     @if(!empty($customer['custom_field3']) && !empty($customFieldLabels['customer_cf3'])){{ $customFieldLabels['customer_cf3'] }}: {{ $customer['custom_field3'] }}<br />@endif
                     @if(!empty($customer['custom_field4']) && !empty($customFieldLabels['customer_cf4'])){{ $customFieldLabels['customer_cf4'] }}: {{ $customer['custom_field4'] }}<br />@endif
@@ -183,11 +183,11 @@
                         <td></td>
                         <td colspan="3" class="text-secondary small">
                             @foreach(($invoiceItem['attribute_json'] ?? []) as $k => $v)
-                                @if(($v['type'] ?? '') == 'decimal')
-                                    {{ $v['name'] ?? '' }}: {!! CurrencySignHelper::formatInvoice($v['value'] ?? 0, $invoice, $preference) !!};
-                                @elseif(!empty($v['value']))
-                                    {{ $v['name'] ?? '' }}: {{ $v['value'] }};
-                                @endif
+                            @if(($v['type'] ?? '') == 'decimal')
+                            {{ $v['name'] ?? '' }}: {!! CurrencySignHelper::formatInvoice($v['value'] ?? 0, $invoice, $preference) !!};
+                            @elseif(!empty($v['value']))
+                            {{ $v['name'] ?? '' }}: {{ $v['value'] }};
+                            @endif
                             @endforeach
                         </td>
                     </tr>
@@ -199,7 +199,7 @@
                     </tr>
                     @endif
                     @php
-                        $hasProdCf = !empty($invoiceItem['product']['custom_field1']) || !empty($invoiceItem['product']['custom_field2']) || !empty($invoiceItem['product']['custom_field3']) || !empty($invoiceItem['product']['custom_field4']);
+                    $hasProdCf = !empty($invoiceItem['product']['custom_field1']) || !empty($invoiceItem['product']['custom_field2']) || !empty($invoiceItem['product']['custom_field3']) || !empty($invoiceItem['product']['custom_field4']);
                     @endphp
                     @if($hasProdCf)
                     <tr class="table-light">
@@ -257,17 +257,17 @@
 
         {{-- Invoice details / payment instructions --}}
         @php
-            $hasDetail = !empty($preference['pref_inv_detail_heading'])
-                      || !empty($preference['pref_inv_detail_line'])
-                      || !empty($preference['pref_inv_payment_method'])
-                      || !empty($preference['pref_inv_payment_line0_value'])
-                      || !empty($preference['pref_inv_payment_line1_value'])
-                      || !empty($preference['pref_inv_payment_line2_value'])
-                      || !empty($preference['pref_inv_payment_line3_value'])
-                      || !empty($preference['pref_inv_payment_line4_value'])
-                      || !empty($preference['pref_inv_payment_line5_value'])
-                      || !empty($biller['footer']);
-            $hasPaymentMethod = !empty($preference['pref_inv_payment_method']) || !empty($preference['include_online_payment']);
+        $hasDetail = !empty($preference['pref_inv_detail_heading'])
+        || !empty($preference['pref_inv_detail_line'])
+        || !empty($preference['pref_inv_payment_method'])
+        || !empty($preference['pref_inv_payment_line0_value'])
+        || !empty($preference['pref_inv_payment_line1_value'])
+        || !empty($preference['pref_inv_payment_line2_value'])
+        || !empty($preference['pref_inv_payment_line3_value'])
+        || !empty($preference['pref_inv_payment_line4_value'])
+        || !empty($preference['pref_inv_payment_line5_value'])
+        || !empty($biller['footer']);
+        $hasPaymentMethod = !empty($preference['pref_inv_payment_method']) || !empty($preference['include_online_payment']);
         @endphp
         @if($hasDetail)
         <div class="mt-4 pt-3 border-top">
@@ -281,9 +281,9 @@
             <div class="si-payment-section mt-3">
                 <div class="text-secondary small fw-medium mb-2">{{ $LANG['payment_method'] ?? 'Payment method' }}</div>
                 @include('templates.default.partials.payment_processor_badge', [
-                    'methodText' => $preference['pref_inv_payment_method'] ?? '',
-                    'onlinePayments' => $preference['include_online_payment'] ?? '',
-                    'wrapperClass' => 'si-payment-method-prominent',
+                'methodText' => $preference['pref_inv_payment_method'] ?? '',
+                'onlinePayments' => $preference['include_online_payment'] ?? '',
+                'wrapperClass' => 'si-payment-method-prominent',
                 ])
             </div>
             @endif

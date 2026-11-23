@@ -27,7 +27,7 @@ class export
 
         switch ($this->format) {
             case "print":
-                echo($data);
+                echo ($data);
                 break;
 
             case "pdf":
@@ -67,7 +67,7 @@ class export
                     }
                     header("Pragma: no-cache");
                     header("Expires: 0");
-                    echo($data);
+                    echo ($data);
                 }
                 break;
         }
@@ -109,7 +109,7 @@ class export
         header('Content-Type: ' . $mimeType);
         header(
             'Content-Disposition: attachment; filename="' . str_replace(['\\', '"'], ['\\\\', '\\"'], $asciiName)
-            . '"; filename*=UTF-8\'\'' . rawurlencode($downloadName)
+                . '"; filename*=UTF-8\'\'' . rawurlencode($downloadName)
         );
         header('Content-Length: ' . $size);
         header('Cache-Control: private, must-revalidate');
@@ -449,176 +449,173 @@ class export
         global $siUrl;
 
         switch ($this->module) {
-            case "statement":
-            {
-                $invoice = new invoice();
-                $invoice->domain_id = $this->domain_id;
-                $invoice->biller    = $this->biller_id;
-                $invoice->customer  = $this->customer_id;
+            case "statement": {
+                    $invoice = new invoice();
+                    $invoice->domain_id = $this->domain_id;
+                    $invoice->biller    = $this->biller_id;
+                    $invoice->customer  = $this->customer_id;
 
-                $having_count = 0;
-                if ($this->filter_by_date == "yes") {
-                    if (isset($this->start_date)) {
-                        $invoice->start_date = $this->start_date;
+                    $having_count = 0;
+                    if ($this->filter_by_date == "yes") {
+                        if (isset($this->start_date)) {
+                            $invoice->start_date = $this->start_date;
+                        }
+                        if (isset($this->end_date)) {
+                            $invoice->end_date = $this->end_date;
+                        }
+                        if (isset($this->start_date) && isset($this->end_date)) {
+                            $invoice->having = "date_between";
+                        }
+                        $having_count = 1;
                     }
-                    if (isset($this->end_date)) {
-                        $invoice->end_date = $this->end_date;
+
+                    if ($this->show_only_unpaid == "yes") {
+                        if ($having_count == 1) {
+                            $invoice->having_and = "money_owed";
+                        } else {
+                            $invoice->having = "money_owed";
+                        }
                     }
-                    if (isset($this->start_date) && isset($this->end_date)) {
-                        $invoice->having = "date_between";
+
+                    $invoice_all = $invoice->select_all('count');
+                    $invoices    = $invoice_all->fetchAll();
+
+                    $statement = ['total' => 0, 'owing' => 0, 'paid' => 0];
+                    foreach ($invoices as $i => $row) {
+                        $statement['total'] += $row['invoice_total'];
+                        $statement['owing'] += $row['owing'];
+                        $statement['paid']  += $row['INV_PAID'];
                     }
-                    $having_count = 1;
-                }
 
-                if ($this->show_only_unpaid == "yes") {
-                    if ($having_count == 1) {
-                        $invoice->having_and = "money_owed";
-                    } else {
-                        $invoice->having = "money_owed";
-                    }
-                }
+                    $templatePath   = "./templates/default/statement/index.blade.php";
+                    $biller_details = getBiller($this->biller_id, $this->domain_id);
+                    $billers        = $biller_details;
+                    $customer_details = getCustomer($this->customer_id, $this->domain_id);
 
-                $invoice_all = $invoice->select_all('count');
-                $invoices    = $invoice_all->fetchAll();
+                    $this->file_name = "statement_{$this->biller_id}_{$this->customer_id}_{$invoice->start_date}_{$invoice->end_date}";
 
-                $statement = ['total' => 0, 'owing' => 0, 'paid' => 0];
-                foreach ($invoices as $i => $row) {
-                    $statement['total'] += $row['invoice_total'];
-                    $statement['owing'] += $row['owing'];
-                    $statement['paid']  += $row['INV_PAID'];
-                }
-
-                $templatePath   = "./templates/default/statement/index.blade.php";
-                $biller_details = getBiller($this->biller_id, $this->domain_id);
-                $billers        = $biller_details;
-                $customer_details = getCustomer($this->customer_id, $this->domain_id);
-
-                $this->file_name = "statement_{$this->biller_id}_{$this->customer_id}_{$invoice->start_date}_{$invoice->end_date}";
-
-                $bladeView->assign('biller_id',       $this->biller_id);
-                $bladeView->assign('biller_details',  $biller_details);
-                $bladeView->assign('billers',         $billers);
-                $bladeView->assign('customer_id',     $this->customer_id);
-                $bladeView->assign('customer_details', $customer_details);
-                $bladeView->assign('show_only_unpaid', $this->show_only_unpaid);
-                $bladeView->assign('filter_by_date',  $this->filter_by_date);
-                $bladeView->assign('invoices',        $invoices);
-                $bladeView->assign('start_date',      $this->start_date);
-                $bladeView->assign('end_date',        $this->end_date);
-                $bladeView->assign('statement',       $statement);
-                $data = $bladeView->fetch("." . $templatePath);
-                break;
-            }
-
-            case "payment":
-            {
-                $payment     = getPayment($this->id);
-                $invoice     = getInvoice($payment['ac_inv_id'], $this->domain_id);
-                $biller      = getBiller($payment['biller_id'], $this->domain_id);
-                $logo        = getLogo($biller);
-                $logo        = str_replace(" ", "%20", $logo);
-                $customer    = getCustomer($payment['customer_id'], $this->domain_id);
-                $invoiceType = getInvoiceType($invoice['type_id']);
-                $customFieldLabels = getCustomFieldLabels($this->domain_id);
-                $paymentType = getPaymentType($payment['ac_payment_type'], $this->domain_id);
-                $preference  = getPreference($invoice['preference_id'], $this->domain_id);
-
-                $bladeView->assign("payment",          $payment);
-                $bladeView->assign("invoice",          $invoice);
-                $bladeView->assign("biller",           $biller);
-                $bladeView->assign("logo",             $logo);
-                $bladeView->assign("customer",         $customer);
-                $bladeView->assign("invoiceType",      $invoiceType);
-                $bladeView->assign("paymentType",      $paymentType);
-                $bladeView->assign("preference",       $preference);
-                $bladeView->assign("customFieldLabels", $customFieldLabels);
-                $bladeView->assign('pageActive',       'payment');
-                $bladeView->assign('active_tab',       '#money');
-
-                $css = $siUrl . "/templates/invoices/default/style.css";
-                $bladeView->assign('css', $css);
-
-                $templatePath = "./templates/default/payments/print.blade.php";
-                $data = $bladeView->fetch("." . $templatePath);
-                break;
-            }
-
-            case "invoice":
-            {
-                $invoiceobj  = new invoice();
-                $invoiceobj->domain_id = $this->domain_id;
-                $invoice     = $invoiceobj->select($this->id, $this->domain_id);
-                $invoice_number_of_taxes = numberOfTaxesForInvoice($this->id, $this->domain_id);
-                $customer    = getCustomer($invoice['customer_id'], $this->domain_id);
-                $billerobj   = new biller();
-                $billerobj->domain_id = $this->domain_id;
-                $biller      = $billerobj->select($invoice['biller_id']);
-                $preference  = getPreference($invoice['preference_id'], $this->domain_id);
-                $LANG        = getLanguageArray($preference['language']);
-                if (!is_array($LANG)) {
-                    $LANG = [];
-                }
-                $preference  = InvoiceTokens::expandPreference($preference, $invoice, $biller, $customer, $LANG);
-                if (!empty($biller['footer'])) {
-                    $biller['footer'] = InvoiceTokens::expandString($biller['footer'], $invoice, $biller, $customer, $preference, $LANG);
-                }
-                $defaults    = getSystemDefaults($this->domain_id);
-                $logo        = getLogo($biller);
-                $logo        = str_replace(" ", "%20", $logo);
-                $invoiceItems = $invoiceobj->getInvoiceItems($this->id, $this->domain_id);
-
-                $spc2us_pref    = str_replace(" ", "_", $invoice['index_name']);
-                $this->file_name = $spc2us_pref;
-
-                $customFieldLabels = getCustomFieldLabels($this->domain_id);
-
-                // Use the dedicated export template for all office file exports (xlsx/docx/ods/odt)
-                $file_type_norm = strtolower($this->file_type ?? '');
-                if ($file_type_norm === 'xls') $file_type_norm = 'xlsx';
-                if ($file_type_norm === 'doc') $file_type_norm = 'docx';
-                $isOfficeExport = ($this->format === 'file' && in_array($file_type_norm, ['xlsx', 'docx', 'ods', 'odt']));
-                $template = $isOfficeExport
-                    ? ($defaults['export_template'] ?: 'export')
-                    : $defaults['template'];
-
-                // Fall back to 'export' template if configured template folder is missing
-                if ($isOfficeExport && !is_dir("./templates/invoices/{$template}")) {
-                    $template = 'export';
-                }
-
-                $templatePath      = "./templates/invoices/${template}/template.blade.php";
-                $template_path     = "templates.invoices.{$template}";
-                $css               = $siUrl . "/templates/invoices/${template}/style.css";
-
-                $css_inline = '';
-                if ($this->format === 'pdf') {
-                    $cssPath = "./templates/invoices/{$template}/style.css";
-                    if (is_file($cssPath) && is_readable($cssPath)) {
-                        $css_inline = file_get_contents($cssPath) ?: '';
-                    }
-                }
-
-                $pageActive = "invoices";
-                $bladeView->assign('pageActive', $pageActive);
-
-                if (file_exists($templatePath)) {
-                    $this->assignTemplateLanguage($preference);
-                    $bladeView->assign('biller',                 $biller);
-                    $bladeView->assign('customer',               $customer);
-                    $bladeView->assign('invoice',                $invoice);
-                    $bladeView->assign('invoice_number_of_taxes', $invoice_number_of_taxes);
-                    $bladeView->assign('preference',             $preference);
-                    $bladeView->assign('logo',                   $logo);
-                    $bladeView->assign('template',               $template);
-                    $bladeView->assign('invoiceItems',           $invoiceItems);
-                    $bladeView->assign('template_path',          $template_path);
-                    $bladeView->assign('css',                    $css);
-                    $bladeView->assign('css_inline',             $css_inline);
-                    $bladeView->assign('customFieldLabels',      $customFieldLabels);
+                    $bladeView->assign('biller_id',       $this->biller_id);
+                    $bladeView->assign('biller_details',  $biller_details);
+                    $bladeView->assign('billers',         $billers);
+                    $bladeView->assign('customer_id',     $this->customer_id);
+                    $bladeView->assign('customer_details', $customer_details);
+                    $bladeView->assign('show_only_unpaid', $this->show_only_unpaid);
+                    $bladeView->assign('filter_by_date',  $this->filter_by_date);
+                    $bladeView->assign('invoices',        $invoices);
+                    $bladeView->assign('start_date',      $this->start_date);
+                    $bladeView->assign('end_date',        $this->end_date);
+                    $bladeView->assign('statement',       $statement);
                     $data = $bladeView->fetch("." . $templatePath);
+                    break;
                 }
-                break;
-            }
+
+            case "payment": {
+                    $payment     = getPayment($this->id);
+                    $invoice     = getInvoice($payment['ac_inv_id'], $this->domain_id);
+                    $biller      = getBiller($payment['biller_id'], $this->domain_id);
+                    $logo        = getLogo($biller);
+                    $logo        = str_replace(" ", "%20", $logo);
+                    $customer    = getCustomer($payment['customer_id'], $this->domain_id);
+                    $invoiceType = getInvoiceType($invoice['type_id']);
+                    $customFieldLabels = getCustomFieldLabels($this->domain_id);
+                    $paymentType = getPaymentType($payment['ac_payment_type'], $this->domain_id);
+                    $preference  = getPreference($invoice['preference_id'], $this->domain_id);
+
+                    $bladeView->assign("payment",          $payment);
+                    $bladeView->assign("invoice",          $invoice);
+                    $bladeView->assign("biller",           $biller);
+                    $bladeView->assign("logo",             $logo);
+                    $bladeView->assign("customer",         $customer);
+                    $bladeView->assign("invoiceType",      $invoiceType);
+                    $bladeView->assign("paymentType",      $paymentType);
+                    $bladeView->assign("preference",       $preference);
+                    $bladeView->assign("customFieldLabels", $customFieldLabels);
+                    $bladeView->assign('pageActive',       'payment');
+                    $bladeView->assign('active_tab',       '#money');
+
+                    $css = $siUrl . "/templates/invoices/default/style.css";
+                    $bladeView->assign('css', $css);
+
+                    $templatePath = "./templates/default/payments/print.blade.php";
+                    $data = $bladeView->fetch("." . $templatePath);
+                    break;
+                }
+
+            case "invoice": {
+                    $invoiceobj  = new invoice();
+                    $invoiceobj->domain_id = $this->domain_id;
+                    $invoice     = $invoiceobj->select($this->id, $this->domain_id);
+                    $invoice_number_of_taxes = numberOfTaxesForInvoice($this->id, $this->domain_id);
+                    $customer    = getCustomer($invoice['customer_id'], $this->domain_id);
+                    $billerobj   = new biller();
+                    $billerobj->domain_id = $this->domain_id;
+                    $biller      = $billerobj->select($invoice['biller_id']);
+                    $preference  = getPreference($invoice['preference_id'], $this->domain_id);
+                    $LANG        = getLanguageArray($preference['language']);
+                    if (!is_array($LANG)) {
+                        $LANG = [];
+                    }
+                    $preference  = InvoiceTokens::expandPreference($preference, $invoice, $biller, $customer, $LANG);
+                    if (!empty($biller['footer'])) {
+                        $biller['footer'] = InvoiceTokens::expandString($biller['footer'], $invoice, $biller, $customer, $preference, $LANG);
+                    }
+                    $defaults    = getSystemDefaults($this->domain_id);
+                    $logo        = getLogo($biller);
+                    $logo        = str_replace(" ", "%20", $logo);
+                    $invoiceItems = $invoiceobj->getInvoiceItems($this->id, $this->domain_id);
+
+                    $spc2us_pref    = str_replace(" ", "_", $invoice['index_name']);
+                    $this->file_name = $spc2us_pref;
+
+                    $customFieldLabels = getCustomFieldLabels($this->domain_id);
+
+                    // Use the dedicated export template for all office file exports (xlsx/docx/ods/odt)
+                    $file_type_norm = strtolower($this->file_type ?? '');
+                    if ($file_type_norm === 'xls') $file_type_norm = 'xlsx';
+                    if ($file_type_norm === 'doc') $file_type_norm = 'docx';
+                    $isOfficeExport = ($this->format === 'file' && in_array($file_type_norm, ['xlsx', 'docx', 'ods', 'odt']));
+                    $template = $isOfficeExport
+                        ? ($defaults['export_template'] ?: 'export')
+                        : $defaults['template'];
+
+                    // Fall back to 'export' template if configured template folder is missing
+                    if ($isOfficeExport && !is_dir("./templates/invoices/{$template}")) {
+                        $template = 'export';
+                    }
+
+                    $templatePath      = "./templates/invoices/${template}/template.blade.php";
+                    $template_path     = "templates.invoices.{$template}";
+                    $css               = $siUrl . "/templates/invoices/${template}/style.css";
+
+                    $css_inline = '';
+                    if ($this->format === 'pdf') {
+                        $cssPath = "./templates/invoices/{$template}/style.css";
+                        if (is_file($cssPath) && is_readable($cssPath)) {
+                            $css_inline = file_get_contents($cssPath) ?: '';
+                        }
+                    }
+
+                    $pageActive = "invoices";
+                    $bladeView->assign('pageActive', $pageActive);
+
+                    if (file_exists($templatePath)) {
+                        $this->assignTemplateLanguage($preference);
+                        $bladeView->assign('biller',                 $biller);
+                        $bladeView->assign('customer',               $customer);
+                        $bladeView->assign('invoice',                $invoice);
+                        $bladeView->assign('invoice_number_of_taxes', $invoice_number_of_taxes);
+                        $bladeView->assign('preference',             $preference);
+                        $bladeView->assign('logo',                   $logo);
+                        $bladeView->assign('template',               $template);
+                        $bladeView->assign('invoiceItems',           $invoiceItems);
+                        $bladeView->assign('template_path',          $template_path);
+                        $bladeView->assign('css',                    $css);
+                        $bladeView->assign('css_inline',             $css_inline);
+                        $bladeView->assign('customFieldLabels',      $customFieldLabels);
+                        $data = $bladeView->fetch("." . $templatePath);
+                    }
+                    break;
+                }
         }
 
         return $data;

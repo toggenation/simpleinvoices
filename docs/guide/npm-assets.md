@@ -1,24 +1,25 @@
+> For AI agents: the complete documentation index is available at /docs/llms.txt, the full documentation bundle is available at /docs/llms-full.txt.
+
 # NPM & Frontend Assets
 
-Simple Invoices uses **npm** (Node Package Manager) to manage frontend vendor libraries — CSS frameworks, JavaScript components, icons, and fonts. This replaces the previous approach of loading these assets from external CDNs (jsDelivr, Google Fonts).
+Simple Invoices uses **npm** (Node Package Manager) to manage frontend vendor libraries: CSS frameworks, JavaScript components, icons, and fonts. This replaces the previous approach of loading these assets from external CDNs (jsDelivr, Google Fonts).
 
 ## What npm manages
 
-| Library | Purpose |
-|---------|---------|
-| `@tabler/core` | UI framework (CSS + JS) |
-| `@tabler/icons-webfont` | Icon font (2600+ icons) |
-| `tom-select` | Searchable dropdowns |
-| `hugerte` | Rich text editor (WYSIWYG) |
-| `litepicker` | Date picker |
-| `apexcharts` | Interactive charts |
-| `@fontsource/inter` | Inter font (self-hosted) |
-| `docsify` | Documentation site engine |
+| Library                 | Purpose                    |
+| ----------------------- | -------------------------- |
+| `@tabler/core`          | UI framework (CSS + JS)    |
+| `@tabler/icons-webfont` | Icon font (2600+ icons)    |
+| `tom-select`            | Searchable dropdowns       |
+| `hugerte`               | Rich text editor (WYSIWYG) |
+| `litepicker`            | Date picker                |
+| `apexcharts`            | Interactive charts         |
+| `@fontsource/inter`     | Inter font (self-hosted)   |
 
 ## What npm does
 
-1. **`npm install`** — reads `package.json`, downloads all libraries into `node_modules/`, and generates `package-lock.json` which locks exact versions for reproducible builds
-2. **`npm run copy-assets`** — runs `scripts/copy-assets.js`, a custom script that copies only the needed distribution files from `node_modules/` into `templates/default/vendor/`. The app's HTML templates reference these local files instead of CDN URLs
+1. **`npm install`**: reads `package.json`, downloads all libraries into `node_modules/`, and generates `package-lock.json` which locks exact versions for reproducible builds
+2. **`npm run copy-assets`**: runs `scripts/copy-assets.js`, a custom script that copies only the needed distribution files from `node_modules/` into `templates/default/vendor/`. The app's HTML templates reference these local files instead of CDN URLs
 
 ```
 node_modules/                          templates/default/vendor/
@@ -79,7 +80,7 @@ npm run copy-assets
 Or specify an exact version:
 
 ```bash
-npm install apexcharts@5.12.0
+npm install apexcharts@8.8.1
 npm run copy-assets
 ```
 
@@ -90,7 +91,7 @@ git checkout other-branch
 npm install      # if package.json differs between branches
 ```
 
----
+***
 
 ## With Docker vs Without Docker
 
@@ -125,8 +126,8 @@ COPY --from=asset-builder /build/templates/default/vendor ...
 This means:
 
 - **You don't need Node.js installed** to build or run the Docker image
-- **You don't need to run `npm install` manually** — `docker compose build` handles it
-- The final Docker image contains **no Node.js** — only the copied asset files
+- **You don't need to run `npm install` manually**: `docker compose build` handles it
+- The final Docker image contains **no Node.js**: only the copied asset files
 - When `package.json` changes, rebuild the image:
 
 ```bash
@@ -136,26 +137,26 @@ docker compose up -d
 
 ### Comparison
 
-| | Without Docker | With Docker |
-|---|---|---|
-| Node.js required on host | Yes | No |
-| Run `npm install` | Manually | Automatically during `docker compose build` |
-| Asset location | `templates/default/vendor/` | Same, inside the container |
-| Rebuild after dependency change | `npm install` | `docker compose build` |
-| Vendor dir in git | No (gitignored) | No (gitignored) |
+|                                 | Without Docker              | With Docker                                 |
+| ------------------------------- | --------------------------- | ------------------------------------------- |
+| Node.js required on host        | Yes                         | No                                          |
+| Run `npm install`               | Manually                    | Automatically during `docker compose build` |
+| Asset location                  | `templates/default/vendor/` | Same, inside the container                  |
+| Rebuild after dependency change | `npm install`               | `docker compose build`                      |
+| Vendor dir in git               | No (gitignored)             | No (gitignored)                             |
 
----
+***
 
 ## Files involved
 
-| File | Purpose |
-|------|---------|
-| `package.json` | Declares which packages and versions are needed |
-| `package-lock.json` | Locks exact versions for reproducible installs (auto-generated, commit this) |
-| `scripts/copy-assets.js` | Copies dist files from `node_modules/` to `templates/default/vendor/` |
-| `templates/default/vendor/` | Destination for copied assets (gitignored, built on deploy) |
-| `node_modules/` | npm download cache (gitignored, ephemeral) |
-| `.dockerignore` | Excludes `node_modules/` from Docker build context |
+| File                        | Purpose                                                                      |
+| --------------------------- | ---------------------------------------------------------------------------- |
+| `package.json`              | Declares which packages and versions are needed                              |
+| `package-lock.json`         | Locks exact versions for reproducible installs (auto-generated, commit this) |
+| `scripts/copy-assets.js`    | Copies dist files from `node_modules/` to `templates/default/vendor/`        |
+| `templates/default/vendor/` | Destination for copied assets (gitignored, built on deploy)                  |
+| `node_modules/`             | npm download cache (gitignored, ephemeral)                                   |
+| `.dockerignore`             | Excludes `node_modules/` from Docker build context                           |
 
 ## Troubleshooting
 
@@ -165,15 +166,16 @@ Node.js is not installed. Install it from [nodejs.org](https://nodejs.org) or us
 
 ### "Cannot find module" or missing assets
 
-Run `npm install` — the `node_modules/` directory may be missing or outdated.
+Run `npm install`: the `node_modules/` directory may be missing or outdated.
 
 ### Assets load but look wrong (old styles)
 
-Run `npm run copy-assets` — the vendor directory may have stale files.
+Run `npm run copy-assets`: the vendor directory may have stale files.
 
 ### Docker build fails at npm stage
 
 Clear Docker's build cache:
+
 ```bash
 docker compose build --no-cache simpleinvoices
 ```

@@ -17,12 +17,10 @@
 @if(get('stage') == 1 )
 
 <div class="si_center">
-<h3>{{ sprintf($LANG['email_invoice_as_pdf'] ?? 'Email %s to Customer as PDF', $invoice['index_name'] ?? '') }}</h3>
+	<h3>{{ sprintf($LANG['email_invoice_as_pdf'] ?? 'Email %s to Customer as PDF', $invoice['index_name'] ?? '') }}</h3>
 </div>
 
 <form name="frmpost" action="index.php?module=invoices&amp;view=email&amp;stage=2&amp;id={{ urlencode(get('id')) }}" method="post">
-
-<div class="card">
 	<div class="card-body">
 		<table class="table table-vcenter">
 			<tr>
@@ -49,7 +47,7 @@
 			</tr>
 			<tr>
 				<th>{{ $LANG['message'] ?? '' }}</th>
-				<td><textarea name="email_notes" class="form-control editor" rows="16" cols="70"></textarea></td>
+				<td><textarea name="email_notes" class="form-control editor" rows="16" cols="70">{{ $customer['custom_field1'] ?? '' }}</textarea></td>
 			</tr>
 		</table>
 	</div>
@@ -59,9 +57,9 @@
 			<button type="submit" class="btn btn-primary ms-auto" name="submit" value="{{ $LANG['email'] ?? '' }}"><i class="ti ti-mail me-1"></i>{{ $LANG['email'] ?? '' }}</button>
 		</div>
 	</div>
-</div>
+	</div>
 
-<input type="hidden" name="op" value="insert_customer" />
+	<input type="hidden" name="op" value="insert_customer" />
 </form>
 @endif
 

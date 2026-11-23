@@ -1,3 +1,4 @@
+/tmp/*
 *.bak
 *.swp
 /.env
@@ -18,7 +19,7 @@ templates/default/vendor/
 docs-rspress/node_modules/
 docs-rspress/.rspress/
 docs/static/
-docs/guide/
+/docs/guide/*
 docs/help/
 docs/features/
 docs/blog/
@@ -27,3 +28,5 @@ docs/get-involved/
 docs/index.html
 docs/404.html
 !docs/.htaccess
+docs/sitemap.xml
+tmp/log/php.log

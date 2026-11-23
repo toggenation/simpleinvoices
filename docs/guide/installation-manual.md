@@ -1,17 +1,19 @@
+> For AI agents: the complete documentation index is available at /docs/llms.txt, the full documentation bundle is available at /docs/llms-full.txt.
+
 # Manual Installation
 
 For environments where Docker is not available or when you prefer full control over the server stack.
 
 ## System Requirements
 
-| Component | Requirement |
-|-----------|-------------|
-| **PHP** | 8.1 or higher |
-| **Web Server** | Apache (with mod_rewrite) or Nginx |
-| **Database** | MySQL 5.7+ / MariaDB 10.3+, PostgreSQL 13+, or SQLite 3 |
+| Component          | Requirement                                                                                       |
+| ------------------ | ------------------------------------------------------------------------------------------------- |
+| **PHP**            | 8.1 or higher                                                                                     |
+| **Web Server**     | Apache (with mod_rewrite) or Nginx                                                                |
+| **Database**       | MySQL 5.7+ / MariaDB 10.3+, PostgreSQL 13+, or SQLite 3                                           |
 | **PHP Extensions** | `pdo`, `pdo_mysql` (or `pdo_pgsql` / `pdo_sqlite`), `mbstring`, `gd`, `zip`, `xml`, `dom`, `intl` |
-| **Node.js** | 18+ (for building frontend vendor assets) |
-| **Composer** | 2.x (for PHP dependencies) |
+| **Node.js**        | 18+ (for building frontend vendor assets)                                                         |
+| **Composer**       | 2.x (for PHP dependencies)                                                                        |
 
 > **Note:** If you already have Node.js and Composer on another machine, you can build the vendor assets there and copy `templates/default/vendor/` and `vendor/` to the server. Node.js is only needed at build time, not runtime.
 
@@ -31,6 +33,7 @@ cd /var/www/html/simpleinvoices
 Create a database and user in your database server:
 
 **MySQL / MariaDB:**
+
 ```sql
 CREATE DATABASE simple_invoices CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
 CREATE USER 'simpleuser'@'localhost' IDENTIFIED BY 'your_password';
@@ -39,6 +42,7 @@ FLUSH PRIVILEGES;
 ```
 
 **PostgreSQL:**
+
 ```sql
 CREATE USER simpleuser WITH PASSWORD 'your_password';
 CREATE DATABASE simple_invoices OWNER simpleuser;
@@ -175,7 +179,7 @@ composer install --no-dev --optimize-autoloader
 npm install && npm run copy-assets
 ```
 
-Then visit the application — database patches will be detected and can be applied manually from **Settings → Options → Database Patches**, or automatically if configured.
+Then visit the application: database patches will be detected and can be applied manually from **Settings → Options → Database Patches**, or automatically if configured.
 
 ## Troubleshooting
 

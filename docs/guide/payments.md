@@ -1,3 +1,5 @@
+> For AI agents: the complete documentation index is available at /docs/llms.txt, the full documentation bundle is available at /docs/llms-full.txt.
+
 # Managing Payments
 
 Track payments received against invoices and process online payments.
@@ -16,25 +18,25 @@ Track payments received against invoices and process online payments.
 
 Configure payment types under **Settings → Payment Types**:
 
-| Type | Use Case |
-|------|----------|
-| **Cash** | Manual cash payments |
-| **Check** | Physical check deposits |
-| **Credit Card** | Card payments processed externally |
+| Type               | Use Case                                          |
+| ------------------ | ------------------------------------------------- |
+| **Cash**           | Manual cash payments                              |
+| **Check**          | Physical check deposits                           |
+| **Credit Card**    | Card payments processed externally                |
 | **Online Payment** | Gateway-processed payments (PayPal, Stripe, etc.) |
 
 ## Online Payment Gateways
 
 Simple Invoices integrates with several payment gateways:
 
-- **PayPal** — Standard PayPal checkout
-- **Stripe** — Credit/debit card processing
-- **Authorize.net** — US-based payment gateway
-- **Adyen** — International payment platform
-- **Coinbase Commerce** — Cryptocurrency payments
-- **eWay** — Australian/NZ payment gateway
-- **Ko-fi** — Simple donation/payment platform
-- **PaymentsGateway** — Generic gateway connector
+- **PayPal**: Standard PayPal checkout
+- **Stripe**: Credit/debit card processing
+- **Authorize.net**: US-based payment gateway
+- **Adyen**: International payment platform
+- **Coinbase Commerce**: Cryptocurrency payments
+- **eWay**: Australian/NZ payment gateway
+- **Ko-fi**: Simple donation/payment platform
+- **PaymentsGateway**: Generic gateway connector
 
 ### Setting Up a Gateway
 
@@ -49,6 +51,7 @@ Simple Invoices integrates with several payment gateways:
 ## Payment Reports
 
 View payment history under **Reports**:
+
 - Total payments by period
 - Payments by customer
 - Outstanding (unpaid) invoices

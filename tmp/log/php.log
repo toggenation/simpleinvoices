@@ -1,0 +1,170 @@
+[23-Nov-2026 04:40:10 Europe/London] Database query failed: SQLSTATE[23505]: Unique violation: 7 ERROR:  duplicate key value violates unique constraint "si_sql_patchmanager_pkey"
+DETAIL:  Key (sql_id)=(1) already exists. [query: INSERT into si_sql_patchmanager (sql_patch_ref, sql_patch, sql_release, sql_statement) VALUES ('54', null, null, null)]
+[23-Nov-2026 04:40:10 Europe/London] Database query failed: SQLSTATE[23505]: Unique violation: 7 ERROR:  duplicate key value violates unique constraint "si_sql_patchmanager_pkey"
+DETAIL:  Key (sql_id)=(2) already exists. [query: INSERT into si_sql_patchmanager (sql_patch_ref, sql_patch, sql_release, sql_statement) VALUES ('55', null, null, null)]
+[23-Nov-2026 04:40:10 Europe/London] Database query failed: SQLSTATE[23505]: Unique violation: 7 ERROR:  duplicate key value violates unique constraint "si_sql_patchmanager_pkey"
+DETAIL:  Key (sql_id)=(3) already exists. [query: INSERT into si_sql_patchmanager (sql_patch_ref, sql_patch, sql_release, sql_statement) VALUES ('56', null, null, null)]
+[23-Nov-2026 04:40:10 Europe/London] Database query failed: SQLSTATE[23505]: Unique violation: 7 ERROR:  duplicate key value violates unique constraint "si_sql_patchmanager_pkey"
+DETAIL:  Key (sql_id)=(4) already exists. [query: INSERT into si_sql_patchmanager (sql_patch_ref, sql_patch, sql_release, sql_statement) VALUES ('57', null, null, null)]
+[23-Nov-2026 04:40:10 Europe/London] Database query failed: SQLSTATE[23505]: Unique violation: 7 ERROR:  duplicate key value violates unique constraint "si_sql_patchmanager_pkey"
+DETAIL:  Key (sql_id)=(5) already exists. [query: INSERT into si_sql_patchmanager (sql_patch_ref, sql_patch, sql_release, sql_statement) VALUES ('58', null, null, null)]
+[23-Nov-2026 04:40:10 Europe/London] Database query failed: SQLSTATE[23505]: Unique violation: 7 ERROR:  duplicate key value violates unique constraint "si_sql_patchmanager_pkey"
+DETAIL:  Key (sql_id)=(6) already exists. [query: INSERT into si_sql_patchmanager (sql_patch_ref, sql_patch, sql_release, sql_statement) VALUES ('59', null, null, null)]
+[23-Nov-2026 04:40:10 Europe/London] Database query failed: SQLSTATE[23505]: Unique violation: 7 ERROR:  duplicate key value violates unique constraint "si_sql_patchmanager_pkey"
+DETAIL:  Key (sql_id)=(7) already exists. [query: INSERT into si_sql_patchmanager (sql_patch_ref, sql_patch, sql_release, sql_statement) VALUES ('60', null, null, null)]
+[23-Nov-2026 04:40:10 Europe/London] Database query failed: SQLSTATE[23505]: Unique violation: 7 ERROR:  duplicate key value violates unique constraint "si_sql_patchmanager_pkey"
+DETAIL:  Key (sql_id)=(8) already exists. [query: INSERT into si_sql_patchmanager (sql_patch_ref, sql_patch, sql_release, sql_statement) VALUES ('61', null, null, null)]
+[23-Nov-2026 04:40:10 Europe/London] Database query failed: SQLSTATE[23505]: Unique violation: 7 ERROR:  duplicate key value violates unique constraint "si_sql_patchmanager_pkey"
+DETAIL:  Key (sql_id)=(9) already exists. [query: INSERT into si_sql_patchmanager (sql_patch_ref, sql_patch, sql_release, sql_statement) VALUES ('62', null, null, null)]
+[23-Nov-2026 04:40:10 Europe/London] Database query failed: SQLSTATE[23505]: Unique violation: 7 ERROR:  duplicate key value violates unique constraint "si_sql_patchmanager_pkey"
+DETAIL:  Key (sql_id)=(10) already exists. [query: INSERT into si_sql_patchmanager (sql_patch_ref, sql_patch, sql_release, sql_statement) VALUES ('63', null, null, null)]
+[23-Nov-2026 04:40:10 Europe/London] Database query failed: SQLSTATE[23505]: Unique violation: 7 ERROR:  duplicate key value violates unique constraint "si_sql_patchmanager_pkey"
+DETAIL:  Key (sql_id)=(11) already exists. [query: INSERT into si_sql_patchmanager (sql_patch_ref, sql_patch, sql_release, sql_statement) VALUES ('64', null, null, null)]
+[23-Nov-2026 04:40:10 Europe/London] Database query failed: SQLSTATE[23505]: Unique violation: 7 ERROR:  duplicate key value violates unique constraint "si_sql_patchmanager_pkey"
+DETAIL:  Key (sql_id)=(12) already exists. [query: INSERT into si_sql_patchmanager (sql_patch_ref, sql_patch, sql_release, sql_statement) VALUES ('65', null, null, null)]
+[23-Nov-2026 04:40:10 Europe/London] Database query failed: SQLSTATE[23505]: Unique violation: 7 ERROR:  duplicate key value violates unique constraint "si_sql_patchmanager_pkey"
+DETAIL:  Key (sql_id)=(13) already exists. [query: INSERT into si_sql_patchmanager (sql_patch_ref, sql_patch, sql_release, sql_statement) VALUES ('66', null, null, null)]
+[23-Nov-2026 04:40:10 Europe/London] Database query failed: SQLSTATE[23505]: Unique violation: 7 ERROR:  duplicate key value violates unique constraint "si_sql_patchmanager_pkey"
+DETAIL:  Key (sql_id)=(14) already exists. [query: INSERT into si_sql_patchmanager (sql_patch_ref, sql_patch, sql_release, sql_statement) VALUES ('67', null, null, null)]
+[23-Nov-2026 04:40:10 Europe/London] Database query failed: SQLSTATE[23505]: Unique violation: 7 ERROR:  duplicate key value violates unique constraint "si_sql_patchmanager_pkey"
+DETAIL:  Key (sql_id)=(15) already exists. [query: INSERT into si_sql_patchmanager (sql_patch_ref, sql_patch, sql_release, sql_statement) VALUES ('68', null, null, null)]
+[23-Nov-2026 04:40:10 Europe/London] Database query failed: SQLSTATE[23505]: Unique violation: 7 ERROR:  duplicate key value violates unique constraint "si_sql_patchmanager_pkey"
+DETAIL:  Key (sql_id)=(16) already exists. [query: INSERT into si_sql_patchmanager (sql_patch_ref, sql_patch, sql_release, sql_statement) VALUES ('69', null, null, null)]
+[23-Nov-2026 04:40:10 Europe/London] Database query failed: SQLSTATE[23505]: Unique violation: 7 ERROR:  duplicate key value violates unique constraint "si_sql_patchmanager_pkey"
+DETAIL:  Key (sql_id)=(17) already exists. [query: INSERT into si_sql_patchmanager (sql_patch_ref, sql_patch, sql_release, sql_statement) VALUES ('70', null, null, null)]
+[23-Nov-2026 04:40:10 Europe/London] Database query failed: SQLSTATE[23505]: Unique violation: 7 ERROR:  duplicate key value violates unique constraint "si_sql_patchmanager_pkey"
+DETAIL:  Key (sql_id)=(18) already exists. [query: INSERT into si_sql_patchmanager (sql_patch_ref, sql_patch, sql_release, sql_statement) VALUES ('71', null, null, null)]
+[23-Nov-2026 04:40:10 Europe/London] Database query failed: SQLSTATE[23505]: Unique violation: 7 ERROR:  duplicate key value violates unique constraint "si_sql_patchmanager_pkey"
+DETAIL:  Key (sql_id)=(19) already exists. [query: INSERT into si_sql_patchmanager (sql_patch_ref, sql_patch, sql_release, sql_statement) VALUES ('72', null, null, null)]
+[23-Nov-2026 04:40:10 Europe/London] Database query failed: SQLSTATE[23505]: Unique violation: 7 ERROR:  duplicate key value violates unique constraint "si_sql_patchmanager_pkey"
+DETAIL:  Key (sql_id)=(20) already exists. [query: INSERT into si_sql_patchmanager (sql_patch_ref, sql_patch, sql_release, sql_statement) VALUES ('73', null, null, null)]
+[23-Nov-2026 04:40:10 Europe/London] Database query failed: SQLSTATE[23505]: Unique violation: 7 ERROR:  duplicate key value violates unique constraint "si_sql_patchmanager_pkey"
+DETAIL:  Key (sql_id)=(21) already exists. [query: INSERT into si_sql_patchmanager (sql_patch_ref, sql_patch, sql_release, sql_statement) VALUES ('74', null, null, null)]
+[23-Nov-2026 04:40:10 Europe/London] Database query failed: SQLSTATE[23505]: Unique violation: 7 ERROR:  duplicate key value violates unique constraint "si_sql_patchmanager_pkey"
+DETAIL:  Key (sql_id)=(22) already exists. [query: INSERT into si_sql_patchmanager (sql_patch_ref, sql_patch, sql_release, sql_statement) VALUES ('75', null, null, null)]
+[23-Nov-2026 04:40:10 Europe/London] Database query failed: SQLSTATE[23505]: Unique violation: 7 ERROR:  duplicate key value violates unique constraint "si_sql_patchmanager_pkey"
+DETAIL:  Key (sql_id)=(23) already exists. [query: INSERT into si_sql_patchmanager (sql_patch_ref, sql_patch, sql_release, sql_statement) VALUES ('76', null, null, null)]
+[23-Nov-2026 04:40:10 Europe/London] Database query failed: SQLSTATE[23505]: Unique violation: 7 ERROR:  duplicate key value violates unique constraint "si_sql_patchmanager_pkey"
+DETAIL:  Key (sql_id)=(24) already exists. [query: INSERT into si_sql_patchmanager (sql_patch_ref, sql_patch, sql_release, sql_statement) VALUES ('77', null, null, null)]
+[23-Nov-2026 04:40:10 Europe/London] Database query failed: SQLSTATE[23505]: Unique violation: 7 ERROR:  duplicate key value violates unique constraint "si_sql_patchmanager_pkey"
+DETAIL:  Key (sql_id)=(25) already exists. [query: INSERT into si_sql_patchmanager (sql_patch_ref, sql_patch, sql_release, sql_statement) VALUES ('78', null, null, null)]
+[23-Nov-2026 04:40:10 Europe/London] Database query failed: SQLSTATE[23505]: Unique violation: 7 ERROR:  duplicate key value violates unique constraint "si_sql_patchmanager_pkey"
+DETAIL:  Key (sql_id)=(26) already exists. [query: INSERT into si_sql_patchmanager (sql_patch_ref, sql_patch, sql_release, sql_statement) VALUES ('79', null, null, null)]
+[23-Nov-2026 04:40:10 Europe/London] Database query failed: SQLSTATE[23505]: Unique violation: 7 ERROR:  duplicate key value violates unique constraint "si_sql_patchmanager_pkey"
+DETAIL:  Key (sql_id)=(27) already exists. [query: INSERT into si_sql_patchmanager (sql_patch_ref, sql_patch, sql_release, sql_statement) VALUES ('80', null, null, null)]
+[23-Nov-2026 04:40:10 Europe/London] Database query failed: SQLSTATE[23505]: Unique violation: 7 ERROR:  duplicate key value violates unique constraint "si_sql_patchmanager_pkey"
+DETAIL:  Key (sql_id)=(28) already exists. [query: INSERT into si_sql_patchmanager (sql_patch_ref, sql_patch, sql_release, sql_statement) VALUES ('81', null, null, null)]
+[23-Nov-2026 04:40:10 Europe/London] Database query failed: SQLSTATE[23505]: Unique violation: 7 ERROR:  duplicate key value violates unique constraint "si_sql_patchmanager_pkey"
+DETAIL:  Key (sql_id)=(29) already exists. [query: INSERT into si_sql_patchmanager (sql_patch_ref, sql_patch, sql_release, sql_statement) VALUES ('82', null, null, null)]
+[23-Nov-2026 04:40:10 Europe/London] Database query failed: SQLSTATE[23505]: Unique violation: 7 ERROR:  duplicate key value violates unique constraint "si_sql_patchmanager_pkey"
+DETAIL:  Key (sql_id)=(30) already exists. [query: INSERT into si_sql_patchmanager (sql_patch_ref, sql_patch, sql_release, sql_statement) VALUES ('83', null, null, null)]
+[23-Nov-2026 04:40:10 Europe/London] Database query failed: SQLSTATE[23505]: Unique violation: 7 ERROR:  duplicate key value violates unique constraint "si_sql_patchmanager_pkey"
+DETAIL:  Key (sql_id)=(31) already exists. [query: INSERT into si_sql_patchmanager (sql_patch_ref, sql_patch, sql_release, sql_statement) VALUES ('84', null, null, null)]
+[23-Nov-2026 04:40:10 Europe/London] Database query failed: SQLSTATE[23505]: Unique violation: 7 ERROR:  duplicate key value violates unique constraint "si_sql_patchmanager_pkey"
+DETAIL:  Key (sql_id)=(32) already exists. [query: INSERT into si_sql_patchmanager (sql_patch_ref, sql_patch, sql_release, sql_statement) VALUES ('85', null, null, null)]
+[23-Nov-2026 04:40:10 Europe/London] Database query failed: SQLSTATE[23505]: Unique violation: 7 ERROR:  duplicate key value violates unique constraint "si_sql_patchmanager_pkey"
+DETAIL:  Key (sql_id)=(33) already exists. [query: INSERT into si_sql_patchmanager (sql_patch_ref, sql_patch, sql_release, sql_statement) VALUES ('86', null, null, null)]
+[23-Nov-2026 04:40:10 Europe/London] Database query failed: SQLSTATE[23505]: Unique violation: 7 ERROR:  duplicate key value violates unique constraint "si_sql_patchmanager_pkey"
+DETAIL:  Key (sql_id)=(34) already exists. [query: INSERT into si_sql_patchmanager (sql_patch_ref, sql_patch, sql_release, sql_statement) VALUES ('87', null, null, null)]
+[23-Nov-2026 04:40:10 Europe/London] Database query failed: SQLSTATE[23505]: Unique violation: 7 ERROR:  duplicate key value violates unique constraint "si_sql_patchmanager_pkey"
+DETAIL:  Key (sql_id)=(35) already exists. [query: INSERT into si_sql_patchmanager (sql_patch_ref, sql_patch, sql_release, sql_statement) VALUES ('88', null, null, null)]
+[23-Nov-2026 04:40:10 Europe/London] Database query failed: SQLSTATE[23505]: Unique violation: 7 ERROR:  duplicate key value violates unique constraint "si_sql_patchmanager_pkey"
+DETAIL:  Key (sql_id)=(36) already exists. [query: INSERT into si_sql_patchmanager (sql_patch_ref, sql_patch, sql_release, sql_statement) VALUES ('89', null, null, null)]
+[23-Nov-2026 04:40:10 Europe/London] Database query failed: SQLSTATE[23505]: Unique violation: 7 ERROR:  duplicate key value violates unique constraint "si_sql_patchmanager_pkey"
+DETAIL:  Key (sql_id)=(37) already exists. [query: INSERT into si_sql_patchmanager (sql_patch_ref, sql_patch, sql_release, sql_statement) VALUES ('90', null, null, null)]
+[23-Nov-2026 04:40:10 Europe/London] Database query failed: SQLSTATE[23505]: Unique violation: 7 ERROR:  duplicate key value violates unique constraint "si_sql_patchmanager_pkey"
+DETAIL:  Key (sql_id)=(38) already exists. [query: INSERT into si_sql_patchmanager (sql_patch_ref, sql_patch, sql_release, sql_statement) VALUES ('91', null, null, null)]
+[23-Nov-2026 04:40:10 Europe/London] Database query failed: SQLSTATE[23505]: Unique violation: 7 ERROR:  duplicate key value violates unique constraint "si_sql_patchmanager_pkey"
+DETAIL:  Key (sql_id)=(39) already exists. [query: INSERT into si_sql_patchmanager (sql_patch_ref, sql_patch, sql_release, sql_statement) VALUES ('92', null, null, null)]
+[23-Nov-2026 04:40:10 Europe/London] Database query failed: SQLSTATE[23505]: Unique violation: 7 ERROR:  duplicate key value violates unique constraint "si_sql_patchmanager_pkey"
+DETAIL:  Key (sql_id)=(40) already exists. [query: INSERT into si_sql_patchmanager (sql_patch_ref, sql_patch, sql_release, sql_statement) VALUES ('93', null, null, null)]
+[23-Nov-2026 04:40:10 Europe/London] Database query failed: SQLSTATE[23505]: Unique violation: 7 ERROR:  duplicate key value violates unique constraint "si_sql_patchmanager_pkey"
+DETAIL:  Key (sql_id)=(41) already exists. [query: INSERT into si_sql_patchmanager (sql_patch_ref, sql_patch, sql_release, sql_statement) VALUES ('94', null, null, null)]
+[23-Nov-2026 04:40:10 Europe/London] Database query failed: SQLSTATE[23505]: Unique violation: 7 ERROR:  duplicate key value violates unique constraint "si_sql_patchmanager_pkey"
+DETAIL:  Key (sql_id)=(42) already exists. [query: INSERT into si_sql_patchmanager (sql_patch_ref, sql_patch, sql_release, sql_statement) VALUES ('95', null, null, null)]
+[23-Nov-2026 04:40:10 Europe/London] Database query failed: SQLSTATE[23505]: Unique violation: 7 ERROR:  duplicate key value violates unique constraint "si_sql_patchmanager_pkey"
+DETAIL:  Key (sql_id)=(43) already exists. [query: INSERT into si_sql_patchmanager (sql_patch_ref, sql_patch, sql_release, sql_statement) VALUES ('96', null, null, null)]
+[23-Nov-2026 04:40:10 Europe/London] Database query failed: SQLSTATE[23505]: Unique violation: 7 ERROR:  duplicate key value violates unique constraint "si_sql_patchmanager_pkey"
+DETAIL:  Key (sql_id)=(44) already exists. [query: INSERT into si_sql_patchmanager (sql_patch_ref, sql_patch, sql_release, sql_statement) VALUES ('97', null, null, null)]
+[23-Nov-2026 04:40:10 Europe/London] Database query failed: SQLSTATE[23505]: Unique violation: 7 ERROR:  duplicate key value violates unique constraint "si_sql_patchmanager_pkey"
+DETAIL:  Key (sql_id)=(45) already exists. [query: INSERT into si_sql_patchmanager (sql_patch_ref, sql_patch, sql_release, sql_statement) VALUES ('98', null, null, null)]
+[23-Nov-2026 04:40:10 Europe/London] Database query failed: SQLSTATE[23505]: Unique violation: 7 ERROR:  duplicate key value violates unique constraint "si_sql_patchmanager_pkey"
+DETAIL:  Key (sql_id)=(46) already exists. [query: INSERT into si_sql_patchmanager (sql_patch_ref, sql_patch, sql_release, sql_statement) VALUES ('99', null, null, null)]
+[23-Nov-2026 04:40:10 Europe/London] Database query failed: SQLSTATE[23505]: Unique violation: 7 ERROR:  duplicate key value violates unique constraint "si_sql_patchmanager_pkey"
+DETAIL:  Key (sql_id)=(47) already exists. [query: INSERT into si_sql_patchmanager (sql_patch_ref, sql_patch, sql_release, sql_statement) VALUES ('100', null, null, null)]
+[23-Nov-2026 04:40:10 Europe/London] Database query failed: SQLSTATE[23505]: Unique violation: 7 ERROR:  duplicate key value violates unique constraint "si_sql_patchmanager_pkey"
+DETAIL:  Key (sql_id)=(48) already exists. [query: INSERT into si_sql_patchmanager (sql_patch_ref, sql_patch, sql_release, sql_statement) VALUES ('101', null, null, null)]
+[23-Nov-2026 04:40:10 Europe/London] Database query failed: SQLSTATE[23505]: Unique violation: 7 ERROR:  duplicate key value violates unique constraint "si_sql_patchmanager_pkey"
+DETAIL:  Key (sql_id)=(49) already exists. [query: INSERT into si_sql_patchmanager (sql_patch_ref, sql_patch, sql_release, sql_statement) VALUES ('102', null, null, null)]
+[23-Nov-2026 04:40:10 Europe/London] Database query failed: SQLSTATE[23505]: Unique violation: 7 ERROR:  duplicate key value violates unique constraint "si_sql_patchmanager_pkey"
+DETAIL:  Key (sql_id)=(50) already exists. [query: INSERT into si_sql_patchmanager (sql_patch_ref, sql_patch, sql_release, sql_statement) VALUES ('103', null, null, null)]
+[23-Nov-2026 04:40:10 Europe/London] Database query failed: SQLSTATE[23505]: Unique violation: 7 ERROR:  duplicate key value violates unique constraint "si_sql_patchmanager_pkey"
+DETAIL:  Key (sql_id)=(51) already exists. [query: INSERT into si_sql_patchmanager (sql_patch_ref, sql_patch, sql_release, sql_statement) VALUES ('104', null, null, null)]
+[23-Nov-2026 04:40:10 Europe/London] Database query failed: SQLSTATE[23505]: Unique violation: 7 ERROR:  duplicate key value violates unique constraint "si_sql_patchmanager_pkey"
+DETAIL:  Key (sql_id)=(52) already exists. [query: INSERT into si_sql_patchmanager (sql_patch_ref, sql_patch, sql_release, sql_statement) VALUES ('105', null, null, null)]
+[23-Nov-2026 04:40:10 Europe/London] Database query failed: SQLSTATE[23505]: Unique violation: 7 ERROR:  duplicate key value violates unique constraint "si_sql_patchmanager_pkey"
+DETAIL:  Key (sql_id)=(53) already exists. [query: INSERT into si_sql_patchmanager (sql_patch_ref, sql_patch, sql_release, sql_statement) VALUES ('106', null, null, null)]
+[23-Nov-2026 04:40:10 Europe/London] Database query failed: SQLSTATE[23505]: Unique violation: 7 ERROR:  duplicate key value violates unique constraint "si_sql_patchmanager_pkey"
+DETAIL:  Key (sql_id)=(54) already exists. [query: INSERT into si_sql_patchmanager (sql_patch_ref, sql_patch, sql_release, sql_statement) VALUES ('107', null, null, null)]
+[23-Nov-2026 04:40:11 Europe/London] Database query failed: SQLSTATE[42601]: Syntax error: 7 ERROR:  unterminated quoted string at or near "'DELETE FROM si_invoice_type WHERE inv_ty_id = 3"
+LINE 1: ... itemised (consulting type removed)', '20090704', 'DELETE FR...
+                                                             ^ [query: INSERT into si_sql_patchmanager (sql_patch_ref, sql_patch, sql_release, sql_statement) VALUES ('203', 'Move all old consulting style invoices to itemised (consulting type removed)', '20090704', 'DELETE FROM si_invoice_type WHERE inv_ty_id = 3]
+[23-Nov-2026 04:40:11 Europe/London] Database query failed: SQLSTATE[42601]: Syntax error: 7 ERROR:  unterminated quoted string at or near "')"
+LINE 1: UPDATE si_invoices SET type_id = 2 where type_id = 3')
+                                                            ^ [query: UPDATE si_invoices SET type_id = 2 where type_id = 3')]
+[23-Nov-2026 04:40:11 Europe/London] Database query failed: SQLSTATE[42601]: Syntax error: 7 ERROR:  unterminated quoted string at or near "'si_invoices: denormalised list columns (totals, names, index label"
+LINE 1: ...patch, sql_release, sql_statement) VALUES ('338', 'si_invoic...
+                                                             ^ [query: INSERT into si_sql_patchmanager (sql_patch_ref, sql_patch, sql_release, sql_statement) VALUES ('338', 'si_invoices: denormalised list columns (totals, names, index label]
+[23-Nov-2026 04:40:11 Europe/London] Database query failed: SQLSTATE[42601]: Syntax error: 7 ERROR:  syntax error at or near "maintained"
+LINE 1: maintained by invoice_denorm)', '20260418', 'SELECT 1')
+        ^ [query: maintained by invoice_denorm)', '20260418', 'SELECT 1')]
+[23-Nov-2026 04:40:11 Europe/London] Database query failed: SQLSTATE[42601]: Syntax error: 7 ERROR:  unterminated quoted string at or near "'si_invoices: denormalised list columns (totals, names, index label"
+LINE 1: ...patch, sql_release, sql_statement) VALUES ('356', 'si_invoic...
+                                                             ^ [query: INSERT into si_sql_patchmanager (sql_patch_ref, sql_patch, sql_release, sql_statement) VALUES ('356', 'si_invoices: denormalised list columns (totals, names, index label]
+[23-Nov-2026 04:40:11 Europe/London] Database query failed: SQLSTATE[42601]: Syntax error: 7 ERROR:  syntax error at or near "maintained"
+LINE 1: maintained by invoice_denorm)', '20260418', 'SELECT 1')
+        ^ [query: maintained by invoice_denorm)', '20260418', 'SELECT 1')]
+[23-Nov-2026 04:40:11 Europe/London] Database query failed: SQLSTATE[42601]: Syntax error: 7 ERROR:  syntax error at or near "Backfill"
+LINE 1: ...rency_sign via si_currency', '20260511', 'SELECT 'Backfill p...
+                                                             ^ [query: INSERT into si_sql_patchmanager (sql_patch_ref, sql_patch, sql_release, sql_statement) VALUES ('379', 'si_preferences: backfill currency_id from pref_currency_sign via si_currency', '20260511', 'SELECT 'Backfill preferences.currency_id from pref_currency_sign via si_currency (PHP handler)'')]
+[23-Nov-2026 04:40:11 Europe/London] Database query failed: SQLSTATE[42601]: Syntax error: 7 ERROR:  unterminated quoted string at or near "'ALTER TABLE si_preferences ADD COLUMN pref_invoice_id_prefix VARCHAR(50) DEFAULT NULL"
+LINE 1: ...invoice_id_format to si_preferences', '20260514', 'ALTER TAB...
+                                                             ^ [query: INSERT into si_sql_patchmanager (sql_patch_ref, sql_patch, sql_release, sql_statement) VALUES ('382', 'Add pref_invoice_id_prefix and pref_invoice_id_format to si_preferences', '20260514', 'ALTER TABLE si_preferences ADD COLUMN pref_invoice_id_prefix VARCHAR(50) DEFAULT NULL]
+[23-Nov-2026 04:40:11 Europe/London] Database query failed: SQLSTATE[42601]: Syntax error: 7 ERROR:  syntax error at or near "ADD"
+LINE 1: ADD COLUMN pref_invoice_id_format VARCHAR(20) DEFAULT NULL')
+        ^ [query: ADD COLUMN pref_invoice_id_format VARCHAR(20) DEFAULT NULL')]
+[23-Nov-2026 04:40:14 Europe/London] Database query failed: SQLSTATE[42804]: Datatype mismatch: 7 ERROR:  argument of AND must be type boolean, not type smallint
+LINE 1: SELECT * FROM si_products WHERE visible and domain_id = $1 O...
+                                        ^ [query: SELECT * FROM si_products WHERE visible and domain_id = :domain_id ORDER BY description]
+[23-Nov-2026 04:41:29 Europe/London] Database query failed: SQLSTATE[42804]: Datatype mismatch: 7 ERROR:  argument of AND must be type boolean, not type smallint
+LINE 1: SELECT * FROM si_products WHERE visible and domain_id = $1 O...
+                                        ^ [query: SELECT * FROM si_products WHERE visible and domain_id = :domain_id ORDER BY description]
+[23-Nov-2026 04:43:30 Europe/London] Database query failed: SQLSTATE[42804]: Datatype mismatch: 7 ERROR:  argument of AND must be type boolean, not type smallint
+LINE 1: SELECT * FROM si_products WHERE visible and domain_id = $1 O...
+                                        ^ [query: SELECT * FROM si_products WHERE visible and domain_id = :domain_id ORDER BY description]
+[23-Nov-2026 04:43:59 Europe/London] Database query failed: SQLSTATE[42804]: Datatype mismatch: 7 ERROR:  argument of AND must be type boolean, not type smallint
+LINE 1: SELECT * FROM si_products WHERE visible and domain_id = $1 O...
+                                        ^ [query: SELECT * FROM si_products WHERE visible and domain_id = :domain_id ORDER BY description]
+[23-Nov-2026 04:44:29 Europe/London] Database query failed: SQLSTATE[42804]: Datatype mismatch: 7 ERROR:  argument of AND must be type boolean, not type smallint
+LINE 1: SELECT * FROM si_products WHERE visible and domain_id = $1 O...
+                                        ^ [query: SELECT * FROM si_products WHERE visible and domain_id = :domain_id ORDER BY description]
+[23-Nov-2026 04:44:41 Europe/London] Database query failed: SQLSTATE[42804]: Datatype mismatch: 7 ERROR:  argument of AND must be type boolean, not type smallint
+LINE 1: SELECT * FROM si_products WHERE visible and domain_id = $1 O...
+                                        ^ [query: SELECT * FROM si_products WHERE visible and domain_id = :domain_id ORDER BY description]
+[23-Nov-2026 04:45:35 Europe/London] Database query failed: SQLSTATE[42804]: Datatype mismatch: 7 ERROR:  argument of AND must be type boolean, not type smallint
+LINE 1: SELECT * FROM si_products WHERE visible and domain_id = $1 O...
+                                        ^ [query: SELECT * FROM si_products WHERE visible and domain_id = :domain_id ORDER BY description]
+[23-Nov-2026 04:45:37 Europe/London] Database query failed: SQLSTATE[42804]: Datatype mismatch: 7 ERROR:  argument of AND must be type boolean, not type smallint
+LINE 1: SELECT * FROM si_products WHERE visible and domain_id = $1 O...
+                                        ^ [query: SELECT * FROM si_products WHERE visible and domain_id = :domain_id ORDER BY description]
+[23-Nov-2026 04:51:09 Europe/London] Database query failed: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ''DELETE FROM si_invoice_type WHERE inv_ty_id = 3' at line 1 [query: INSERT into si_sql_patchmanager (sql_patch_ref, sql_patch, sql_release, sql_statement) VALUES ('203', 'Move all old consulting style invoices to itemised (consulting type removed)', '20090704', 'DELETE FROM si_invoice_type WHERE inv_ty_id = 3]
+[23-Nov-2026 04:51:09 Europe/London] Database query failed: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '')' at line 1 [query: UPDATE si_invoices SET type_id = 2 where type_id = 3')]
+[23-Nov-2026 04:51:10 Europe/London] Database query failed: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ''si_invoices: denormalised list columns (totals, names, index label' at line 1 [query: INSERT into si_sql_patchmanager (sql_patch_ref, sql_patch, sql_release, sql_statement) VALUES ('338', 'si_invoices: denormalised list columns (totals, names, index label]
+[23-Nov-2026 04:51:10 Europe/London] Database query failed: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'maintained by invoice_denorm)', '20260418', 'SELECT 1')' at line 1 [query: maintained by invoice_denorm)', '20260418', 'SELECT 1')]
+[23-Nov-2026 04:51:10 Europe/London] Database query failed: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ''si_invoices: denormalised list columns (totals, names, index label' at line 1 [query: INSERT into si_sql_patchmanager (sql_patch_ref, sql_patch, sql_release, sql_statement) VALUES ('356', 'si_invoices: denormalised list columns (totals, names, index label]
+[23-Nov-2026 04:51:10 Europe/London] Database query failed: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'maintained by invoice_denorm)', '20260418', 'SELECT 1')' at line 1 [query: maintained by invoice_denorm)', '20260418', 'SELECT 1')]
+[23-Nov-2026 04:51:10 Europe/London] Database query failed: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'Backfill preferences.currency_id from pref_currency_sign via si_currency (PHP...' at line 1 [query: INSERT into si_sql_patchmanager (sql_patch_ref, sql_patch, sql_release, sql_statement) VALUES ('379', 'si_preferences: backfill currency_id from pref_currency_sign via si_currency', '20260511', 'SELECT 'Backfill preferences.currency_id from pref_currency_sign via si_currency (PHP handler)'')]
+[23-Nov-2026 04:51:10 Europe/London] Database query failed: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ''ALTER TABLE si_preferences ADD COLUMN pref_invoice_id_prefix VARCHAR(50) DEF...' at line 1 [query: INSERT into si_sql_patchmanager (sql_patch_ref, sql_patch, sql_release, sql_statement) VALUES ('382', 'Add pref_invoice_id_prefix and pref_invoice_id_format to si_preferences', '20260514', 'ALTER TABLE si_preferences ADD COLUMN pref_invoice_id_prefix VARCHAR(50) DEFAULT NULL]
+[23-Nov-2026 04:51:10 Europe/London] Database query failed: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'ADD COLUMN pref_invoice_id_format VARCHAR(20) DEFAULT NULL')' at line 1 [query: ADD COLUMN pref_invoice_id_format VARCHAR(20) DEFAULT NULL')]
+[23-Nov-2026 04:56:51 Europe/London] mPDF Error: Temporary files directory "/home/ja/dev/simpleinvoices/vendor/mpdf/mpdf/src/Config/../../tmp/mpdf" is not writable
+[23-Nov-2026 04:58:08 Europe/London] mPDF Error: Temporary files directory "/home/ja/dev/simpleinvoices/vendor/mpdf/mpdf/src/Config/../../tmp/mpdf" is not writable
